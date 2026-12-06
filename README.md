@@ -3,14 +3,14 @@
 Collection of solved LeetCode problems in Python.
 
 <!-- LEETCODE_STATS_START -->
-![LeetCode Difficulty Distribution](assets/leetcode-difficulty.svg?v=38-88-1-1)
+![LeetCode Difficulty Distribution](assets/leetcode-difficulty.svg?v=38-90-1-1)
 
-**Total solved:** 128
+**Total solved:** 130
 
 | Difficulty | Count |
 |---|---:|
 | Easy | 38 |
-| Medium | 88 |
+| Medium | 90 |
 | Hard | 1 |
 
 
